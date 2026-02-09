@@ -24,7 +24,7 @@
                             </span>
                             <div class="media-body">
                                 <h5 class="media-heading">
-                                    <strong>John Smith</strong>
+                                    <strong>Robert Santiago</strong>
                                 </h5>
                                 <p class="small text-muted"><i class="fa fa-clock-o"></i> Yesterday at 4:32 PM</p>
                                 <p>Lorem ipsum dolor sit amet, consectetur...</p>
@@ -105,6 +105,32 @@
             <li>
                 <a href="categories.php">
                     <i class="fa fa-fw fa-wrench"></i> Categories
+                </a>
+            </li>
+ <li>
+                <a href="orders.php">
+                    <i class="fa fa-fw fa-circle"></i> Orders
+                </a>
+            </li>
+
+
+ <li>
+                <a href="javascript:;" data-toggle="collapse" data-target="#product-dropdown">
+                    <i class="fa fa-fw fa-square"></i> Products </i>
+                </a>
+                <ul id="product-dropdown" class="collapse">
+                    <li>
+                        <a href="products.php?source=add_product">Add Products</a>
+                    </li>
+                    <li>
+                        <a href="products.php">View Products</a>
+                    </li>
+                </ul>
+            </li>
+    
+  <li>
+                <a href="profile.php">
+                    <i class="fa fa-fw fa-user"></i> Profile
                 </a>
             </li>
 

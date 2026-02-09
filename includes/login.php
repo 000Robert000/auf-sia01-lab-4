@@ -20,26 +20,28 @@ if (isset($_POST['login'])) {
         header("Location: ../index.php");
     } else {
         while ($Row = mysqli_fetch_array($select_user_query)) {
-            $user_id = $Row['user_id'];
-            $user_role = $Row['user_role'];
-            $user_name = $Row['user_name'];
-            $user_firstname = $Row['user_firstname'];
-            $user_lastname = $Row['user_lastname'];
-            $user_password = $Row['user_password'];
+    $user_id = $Row['user_id'];
+    $user_role = $Row['user_role'];
+    $user_name = $Row['user_name'];
+    
+    $user_email = $Row['user_email']; 
+    
+    $user_firstname = $Row['user_firstname'];
+    $user_lastname = $Row['user_lastname'];
+    $user_password = $Row['user_password'];
 
-            // Engrypt Password.
-            $password = crypt($user_password, $password);
 
-            if ($username === $user_name || $password === $user_password) {
-                $_SESSION['user_id'] = $user_id;
-                $_SESSION['username'] = $user_name;
-                $_SESSION['firstname'] = $user_firstname;
-                $_SESSION['lastname'] = $user_lastname;
-                $_SESSION['role'] = $user_role;
-                header("Location: ../admin/index.php");
-            } else {
-                header("Location: ../index.php");
-            }
-        }
+    if ($username === $user_name || $password === $user_password) {
+        $_SESSION['user_id'] = $user_id;
+        $_SESSION['username'] = $user_name;
+        
+        $_SESSION['user_email'] = $user_email; 
+        
+        $_SESSION['firstname'] = $user_firstname;
+        $_SESSION['lastname'] = $user_lastname;
+        $_SESSION['role'] = $user_role;
+        header("Location: ../admin/index.php");
+    }
+}
     }
 }

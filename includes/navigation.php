@@ -29,6 +29,8 @@ session_start();
                 ?>
                 <li><a href='admin'>Admin</a></li>
                 <li><a href='registration.php'>Registration</a></li>
+                <li><a href='shop.php'>Products</a></li>
+                <li><a href='cart.php'>Cart</a></li>
                 <?php
 
                 if (isset($_SESSION['role'])) {
